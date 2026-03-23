@@ -53,3 +53,13 @@
 - [x] Add offline indicator to app header
 - [x] Register service worker in main.tsx
 - [x] Add PWA meta tags to HTML head
+
+
+## Phase 8: Android APK Build Setup
+- [x] Install Capacitor and configure Android project
+- [x] Build web assets and sync to Android
+- [x] Create APK build guide with local build instructions
+- [x] Create GitHub Actions workflow for automated APK builds
+- [ ] Build and sign APK locally (requires Java 17+)
+- [ ] Test APK on Android device
+- [ ] Upload to Google Play Store (optional)
