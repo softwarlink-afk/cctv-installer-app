@@ -44,3 +44,12 @@
 ## Phase 6: Tests & Delivery
 - [x] Vitest unit tests for backend routers (10 tests, all passing)
 - [x] Final checkpoint and delivery
+
+
+## Phase 7: PWA & Mobile Installation
+- [x] Create PWA manifest.json with app metadata
+- [x] Implement service worker for offline support
+- [x] Add PWA installation prompt with UI component
+- [x] Add offline indicator to app header
+- [x] Register service worker in main.tsx
+- [x] Add PWA meta tags to HTML head
