@@ -1,0 +1,46 @@
+# CCTV Pro Installer - Project TODO
+
+## Phase 1: Database Schema & Backend
+- [x] Design and migrate database schema (projects, cameras, equipment, quotations)
+- [x] Seed default equipment catalog (cameras, DVR/NVR, cables, accessories)
+- [x] Backend routers: projects CRUD
+- [x] Backend routers: equipment catalog
+- [x] Backend routers: quotation CRUD
+- [x] Backend routers: camera placements CRUD
+
+## Phase 2: Global Layout & Navigation
+- [x] Global theme (dark elegant, deep navy/slate + gold accents)
+- [x] AppLayout with sidebar navigation
+- [x] Projects list page (dashboard home)
+- [x] Project detail page shell
+
+## Phase 3: Floor Plan Editor
+- [x] Canvas-based floor plan editor (upload image background)
+- [x] Drag-and-drop camera placement on canvas
+- [x] Camera types: Dome, Bullet, PTZ, Fisheye, Turret, Box
+- [x] Camera field-of-view (FOV) cone visualization
+- [x] Detection zone overlay
+- [x] DVR/NVR placement on canvas
+- [x] Cable path drawing between cameras and DVR
+- [x] Cable length auto-calculation based on positions
+
+## Phase 4: Equipment Catalog & Quotation
+- [x] Equipment catalog page with search and filter
+- [x] Product cards with specs and pricing
+- [x] Add to project / quotation from catalog
+- [x] Quotation builder page
+- [x] Auto-calculate equipment costs
+- [x] Labor cost configuration
+- [x] Tax and discount fields
+- [x] Quotation summary with itemized pricing
+
+## Phase 5: PDF Export & Polish
+- [x] PDF export for quotation (browser print / save as PDF)
+- [x] Company profile settings (name, address, phone, email)
+- [x] Print-friendly quotation layout
+- [x] Mobile-responsive design
+- [x] Landing page with feature highlights
+
+## Phase 6: Tests & Delivery
+- [x] Vitest unit tests for backend routers (10 tests, all passing)
+- [x] Final checkpoint and delivery
